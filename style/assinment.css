@@ -1,0 +1,163 @@
+
+*{
+    margin: 0%;
+    padding: 0%;
+}
+html{
+    scroll-behavior: smooth;
+}
+body{
+    color: #0D1321;
+    font-family: Azeret" Mono";
+}
+
+nav{
+    margin-bottom: 30px;
+}
+
+
+.header{
+    display: flex;
+    justify-content: space-between;
+}
+.btn{
+    font-size: 20px;
+    /* padding: 24px 17px; */
+    font-weight: 300px;
+    margin: 20px;
+    color: #0D1321;
+
+}
+.head{
+    font-size: 28px;
+    font-weight: bolder;
+    color: #0D1321;
+}
+     /* 1st Banner  */
+     .banner-one{
+         background-image: url(../assets/Hero-bg.png);
+         background-repeat: no-repeat;
+         background-size: cover;
+         height: 652px;
+         /* width: 1440px; */
+
+     }
+     .Banner-content{
+        text-align: center;
+        gap: 32px;
+        
+     }
+    .title-one{
+        margin-bottom: 20px;
+        font-size: 48px;
+        font-weight: bolder;
+        color: #0D1321;
+    }
+    .title-one-description{
+        margin-bottom: 20px;
+        color: #0D1321;
+        font-size: 16px;
+    }
+    .title-btn{
+        background-color:#0D1321;
+        color: white;
+        padding: 24px 21px;
+        font-size: 24px;
+    }
+    /* first section */
+    .section-continar{
+        padding: 30px;
+        border: 1px solid;
+        margin: 30px;
+    }
+    .second-banner-continar{
+        text-align: center;
+        margin-top: 5%;
+    }
+    .Continar-title{
+        margin-bottom: 20px;
+        font-size: 32px;
+        font-weight: bolder;
+        
+    }
+    .continar-description{
+        margin-bottom: 20px;
+    }
+   .section-one{
+    display: flex;
+    
+    text-align:left;
+    align-items: center;
+    justify-content: space-evenly;
+    padding: 0 10px 0 10px;
+    border: 1px solid;
+    
+     
+   }
+   .section-1-title{
+    font-size: 24px;
+    font-weight: bolder;
+    margin-bottom: 10px;
+    color: #0D1321;
+   }
+   /* .text{
+    display: inline-block;
+    background-color: red
+    padding:5px 10px;
+     */
+   
+.second-section{
+  display: flex;
+  text-align: center;
+  align-items: center;
+  color: #0D1321;
+  margin-top: 20px;
+  justify-content: space-evenly;
+  border: 1px solid;
+}
+.video{
+    text-align: center;
+}
+
+/* main-footer */
+.main-footer{
+    /* justify-content: center;
+    align-items: center; */
+    text-align: center;
+    margin-top: 30px;
+    padding: 20px 30px;
+    border: 1px solid;
+}
+.footer-title{
+    color: white;
+    margin-top: 20px;
+}
+.footer-description{
+    margin-top: 30px;
+    color: white;
+    
+}
+
+.main-footer{
+    background-image:url(../assets/handshake.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    height:740px;
+    justify-content: center;
+    align-items: center;
+    align-content: center;
+    border-radius: 20px;
+    margin: 48px 64px 48px 64px;
+}
+.input-btn{
+    font-size: 16px;
+    padding: 10px;
+    width: 300px;
+    border-radius: 10px;
+}
+.submit-btn{
+    font-size: 16px;
+    padding: 5px;
+    width: 110px;
+    border-radius: 10px;
+}
